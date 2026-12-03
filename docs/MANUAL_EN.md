@@ -1,6 +1,6 @@
 # SARC-Tool: User Manual
 
-**Version:** 1.0.0 · **Date:** November 2026 · **INPI registration:** [BR XXXXXXXX-X] · **License:** MIT
+**Version:** 1.0.0 · **Date:** November 2026 · **INPI registration:** BR512026010417-3 · **License:** MIT
 **Code:** https://github.com/andersonportella-collab/SARC-Tool · **Support:** andersonportella@yahoo.com.br
 
 ## 1. Purpose
@@ -75,7 +75,7 @@ Alerts (never exclude results): critical nodes, ambiguous selection, signature c
 (a) ternary map of the five largest regions with the center; (b) slopegraph of positions across methods;
 (c) weight vectors; (d) LOAO τ-b by removed alternative; (e) criteria correlation heat map; (f) radar chart of
 normalized profiles; (g) method correlation heat map. Grayscale and label language are configurable. Each figure
-can be downloaded as PNG 300 dpi.
+can be downloaded as PNG 600 dpi.
 
 ### 4.5 Export tab
 
