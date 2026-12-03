@@ -177,7 +177,7 @@ T = {
     "fig_f": {"pt": "(f) Gráfico de teia dos perfis normalizados", "en": "(f) Radar chart of normalized profiles"},
     "fig_f_sel": {"pt": "Alternativas (até 6)", "en": "Alternatives (up to 6)"},
     "fig_g": {"pt": "(g) Mapa de calor da correlação entre métodos", "en": "(g) Heat map of method correlation"},
-    "png": {"pt": "Baixar PNG 300 dpi", "en": "Download PNG 300 dpi"},
+    "png": {"pt": "Baixar PNG 600 dpi", "en": "Download PNG 600 dpi"},
     # export
     "exp_tables": {"pt": "Tabelas", "en": "Tables"},
     "exp_csv": {"pt": "Baixar CSV", "en": "Download CSV"},
