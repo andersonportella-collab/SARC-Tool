@@ -33,7 +33,7 @@ Online app: *https://sarc-tool.streamlit.app/*
 5. **Diagnostics**: convergence between the two largest K (signature, θ shift > 0.015, area difference > 0.01, as
    alerts only), critical nodes, ambiguity, identifiability (collinearity of w^PSI − u and w^GMD − u, small ρ,
    two or fewer active criteria, PSI practically uniform).
-6. **Charts** (matplotlib, PT or EN labels, optional grayscale, PNG 300 dpi): ternary map of the five largest
+6. **Charts** (matplotlib, PT or EN labels, optional grayscale, PNG 600 dpi): ternary map of the five largest
    regions, slopegraph of positions, weight vectors, LOAO τ-b, criteria correlation heat map, radar chart of
    normalized profiles, method correlation heat map.
 7. **Export**: CSV, XLSX (all tables), JSON reproducibility report (parameters, library versions, SHA-256 data
