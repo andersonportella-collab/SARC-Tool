@@ -1,6 +1,6 @@
 # SARC-Tool: Manual do Usuário
 
-**Versão:** 1.0.0 · **Data:** novembro de 2026 · **Registro INPI:** [BR XXXXXXXX-X] · **Licença:** MIT
+**Versão:** 1.0.0 · **Data:** novembro de 2026 · **Registro INPI:** BR512026010417-3 · **Licença:** MIT
 **Código:** https://github.com/andersonportella-collab/SARC-Tool · **Suporte:** andersonportella@yahoo.com.br
 
 ## 1. Finalidade
@@ -76,7 +76,7 @@ w^GMD − u, ρ pequeno, 2 ou menos critérios ativos.
 (a) mapa ternário das cinco maiores regiões com o centro; (b) inclinação das posições entre métodos; (c) vetores
 de pesos; (d) τ-b do LOAO por alternativa removida; (e) mapa de calor da correlação entre critérios; (f) gráfico
 de teia dos perfis normalizados; (g) mapa de calor da correlação entre métodos. Escala de cinza e idioma dos
-rótulos são configuráveis. Cada figura pode ser baixada em PNG 300 dpi.
+rótulos são configuráveis. Cada figura pode ser baixada em PNG 600 dpi.
 
 ### 4.5 Aba Exportar
 
