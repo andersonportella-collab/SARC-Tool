@@ -33,7 +33,7 @@ Aplicativo online: *URL disponível após a implantação no Streamlit Community
 5. **Diagnósticos**: convergência entre os dois maiores K (assinatura, deslocamento de θ > 0,015, diferença de
    área > 0,01, apenas como alertas), nós críticos, ambiguidade, identificabilidade (colinearidade entre
    w^PSI − u e w^GMD − u, ρ pequeno, 2 ou menos critérios ativos, PSI praticamente uniforme).
-6. **Gráficos** (matplotlib, rótulos em PT ou EN, escala de cinza opcional, PNG 300 dpi): mapa ternário das cinco
+6. **Gráficos** (matplotlib, rótulos em PT ou EN, escala de cinza opcional, PNG 600 dpi): mapa ternário das cinco
    maiores regiões, inclinação das posições, vetores de pesos, τ-b do LOAO, mapa de calor da correlação entre
    critérios, gráfico de teia dos perfis normalizados, mapa de calor da correlação entre métodos.
 7. **Exportação**: CSV, XLSX (todas as tabelas), relatório de reprodutibilidade em JSON (parâmetros, versões das
