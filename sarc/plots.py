@@ -1,4 +1,4 @@
-﻿"""Matplotlib figures (PT/EN labels, optional grayscale, PNG 300 dpi). No Streamlit imports."""
+﻿"""Matplotlib figures (PT/EN labels, optional grayscale, PNG 600 dpi). No Streamlit imports."""
 import io
 
 import numpy as np
@@ -36,7 +36,7 @@ def _pal(gray):
     return GRAY if gray else COLOR
 
 
-def to_png(fig, dpi=300):
+def to_png(fig, dpi=600):
     buf = io.BytesIO()
     fig.savefig(buf, format="png", dpi=dpi, facecolor="white")
     return buf.getvalue()
